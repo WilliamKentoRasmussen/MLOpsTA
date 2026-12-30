@@ -1,5 +1,8 @@
 docs/site/
 
+# dataset
+/data/
+
 # test cache
 manual_test/
 

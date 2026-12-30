@@ -3,7 +3,7 @@ import os
 from invoke import Context, task
 
 WINDOWS = os.name == "nt"
-PROJECT_NAME = "ta"
+PROJECT_NAME = "example_project"
 PYTHON_VERSION = "3.12"
 
 # Project commands
