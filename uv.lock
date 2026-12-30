@@ -466,32 +466,6 @@ wheels = [
 ]
 
 [[package]]
-name = "griffe"
-version = "2.5.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "griffecli" },
-    { name = "griffelib" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/a5/ed/80923662f44220ddf5a011116279f866b58eed27706248fd0f304c7d9c67/griffe-2.5.0.tar.gz", hash = "sha256:9007cb5415490e12cf09491e643e467bb7f2da3a6358483df62ef4ebde280c76", size = 408691, upload-time = "2026-12-21T20:25:31.643Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/f0/1f/13e1581328983e9fd5396c82e9d62370de27f8958a8c1421dbfd9e07e3d8/griffe-2.5.0-py3-none-any.whl", hash = "sha256:cd7ea1951dfa449fe251765ea5d27189540c3a42f634ec5b020ab3604e56fb2c", size = 7175, upload-time = "2026-12-21T20:25:27.947Z" },
-]
-
-[[package]]
-name = "griffecli"
-version = "2.5.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "colorama" },
-    { name = "griffelib" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/93/59/d3245f216315a838ad736db5ae72ab1d5686aaf4369f49784d7aef5c0850/griffecli-2.5.0.tar.gz", hash = "sha256:8e7b3ce01c81c8908fe14a57357ffe9d401d66401f690b70a2a35a9b7694d1a6", size = 65026, upload-time = "2026-12-21T20:25:32.777Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/75/18/f9e8e5276dee37e517873118841174e1a22dd3eea06da3dc8aec0f1805e3/griffecli-2.5.0-py3-none-any.whl", hash = "sha256:e8a39dc10d420877f61f074d1b692c9a87dcc3083016847f055c789600e79986", size = 11774, upload-time = "2026-12-21T20:25:29.045Z" },
-]
-
-[[package]]
 name = "griffelib"
 version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1062,16 +1036,16 @@ wheels = [
 
 [[package]]
 name = "mkdocstrings-python"
-version = "2.0.1"
+version = "2.0.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "griffe" },
+    { name = "griffelib" },
     { name = "mkdocs-autorefs" },
     { name = "mkdocstrings" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/75/d30af27a2906f00eb90143470272376d728521997800f5dce5b340ba35bc/mkdocstrings_python-2.0.1.tar.gz", hash = "sha256:843a562221e6a471fefdd4b45cc6c22d2607ccbad632879234fa9692e9cf7732", size = 199345, upload-time = "2025-12-03T14:26:11.755Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/37/9e/f7804fb4d5944bae95a96a07fcf30ae031c2ed1fc1fe5a5f273c180c6637/mkdocstrings_python-2.0.12.tar.gz", hash = "sha256:e983ee49a59af73381ad53dac9a0b0beb298967165238d4b2f620f12e02c8667", size = 209913, upload-time = "2026-12-21T20:20:26.935Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/06/c5f8deba7d2cbdfa7967a716ae801aa9ca5f734b8f54fd473ef77a088dbe/mkdocstrings_python-2.0.1-py3-none-any.whl", hash = "sha256:66ecff45c5f8b71bf174e11d49afc845c2dfc7fc0ab17a86b6b337e0f24d8d90", size = 105055, upload-time = "2025-12-03T14:26:10.184Z" },
+    { url = "https://files.pythonhosted.org/packages/98/80/3b3e4d8ec14fa88623d95fd310d7fe353c78df74e3a00af98d025cf85105/mkdocstrings_python-2.0.12-py3-none-any.whl", hash = "sha256:e9d2a8dde9adb48351a76f026a5e3cccfacd83b300a255b1e683f7876be70fb7", size = 105766, upload-time = "2026-12-21T20:20:25.312Z" },
 ]
 
 [[package]]
@@ -1733,7 +1707,7 @@ dev = [
     { name = "coverage", specifier = "==7.6.9" },
     { name = "invoke", specifier = "==2.2.0" },
     { name = "mkdocs-material", specifier = "==9.7.1" },
-    { name = "mkdocstrings-python", specifier = "==2.0.1" },
+    { name = "mkdocstrings-python", specifier = "==2.0.12" },
     { name = "mypy", specifier = "==1.19.1" },
     { name = "pre-commit", specifier = "==4.1.0" },
     { name = "pytest", specifier = "==8.3.4" },
